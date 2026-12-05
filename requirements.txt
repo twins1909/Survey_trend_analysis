@@ -1,0 +1,12 @@
+pandas
+numpy
+plotly
+nicegui
+psycopg[binary]
+python-dotenv
+torch
+transformers
+umap-learn
+scikit-learn
+feedparser
+beautifulsoup4

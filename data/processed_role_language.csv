@@ -1,0 +1,281 @@
+﻿year,role,language,respondent_count,role_total,usage_rate
+2022,Backend Developer,C,4271,26502,16.12
+2022,Backend Developer,C#,8475,26502,31.98
+2022,Backend Developer,C++,5132,26502,19.36
+2022,Backend Developer,Go,3963,26502,14.95
+2022,Backend Developer,Java,9863,26502,37.22
+2022,Backend Developer,JavaScript,17557,26502,66.25
+2022,Backend Developer,Python,11964,26502,45.14
+2022,Backend Developer,Rust,2524,26502,9.52
+2022,Data Engineer / Analyst,C,502,3174,15.82
+2022,Data Engineer / Analyst,C#,961,3174,30.28
+2022,Data Engineer / Analyst,C++,563,3174,17.74
+2022,Data Engineer / Analyst,Go,271,3174,8.54
+2022,Data Engineer / Analyst,Java,876,3174,27.6
+2022,Data Engineer / Analyst,JavaScript,1848,3174,58.22
+2022,Data Engineer / Analyst,Python,1931,3174,60.84
+2022,Data Engineer / Analyst,Rust,175,3174,5.51
+2022,Data Scientist / AI,C,1004,4524,22.19
+2022,Data Scientist / AI,C#,828,4524,18.3
+2022,Data Scientist / AI,C++,1289,4524,28.49
+2022,Data Scientist / AI,Go,605,4524,13.37
+2022,Data Scientist / AI,Java,1215,4524,26.86
+2022,Data Scientist / AI,JavaScript,2372,4524,52.43
+2022,Data Scientist / AI,Python,3508,4524,77.54
+2022,Data Scientist / AI,Rust,625,4524,13.82
+2022,DevOps / Cloud,C,1538,9034,17.02
+2022,DevOps / Cloud,C#,2906,9034,32.17
+2022,DevOps / Cloud,C++,1733,9034,19.18
+2022,DevOps / Cloud,Go,2186,9034,24.2
+2022,DevOps / Cloud,Java,3267,9034,36.16
+2022,DevOps / Cloud,JavaScript,6264,9034,69.34
+2022,DevOps / Cloud,Python,5168,9034,57.21
+2022,DevOps / Cloud,Rust,1110,9034,12.29
+2022,Frontend Developer,C,2222,15842,14.03
+2022,Frontend Developer,C#,4789,15842,30.23
+2022,Frontend Developer,C++,2669,15842,16.85
+2022,Frontend Developer,Go,1419,15842,8.96
+2022,Frontend Developer,Java,4580,15842,28.91
+2022,Frontend Developer,JavaScript,13853,15842,87.44
+2022,Frontend Developer,Python,5500,15842,34.72
+2022,Frontend Developer,Rust,1042,15842,6.58
+2022,Full-stack Developer,C,4015,28592,14.04
+2022,Full-stack Developer,C#,10113,28592,35.37
+2022,Full-stack Developer,C++,4836,28592,16.91
+2022,Full-stack Developer,Go,3181,28592,11.13
+2022,Full-stack Developer,Java,9483,28592,33.17
+2022,Full-stack Developer,JavaScript,24265,28592,84.87
+2022,Full-stack Developer,Python,11557,28592,40.42
+2022,Full-stack Developer,Rust,2200,28592,7.69
+2022,Mobile Developer,C,1440,7601,18.94
+2022,Mobile Developer,C#,2391,7601,31.46
+2022,Mobile Developer,C++,1685,7601,22.17
+2022,Mobile Developer,Go,672,7601,8.84
+2022,Mobile Developer,Java,3280,7601,43.15
+2022,Mobile Developer,JavaScript,4888,7601,64.31
+2022,Mobile Developer,Python,2606,7601,34.28
+2022,Mobile Developer,Rust,462,7601,6.08
+2023,Backend Developer,C,1686,13692,12.31
+2023,Backend Developer,C#,3375,13692,24.65
+2023,Backend Developer,C++,2120,13692,15.48
+2023,Backend Developer,Go,2846,13692,20.79
+2023,Backend Developer,Java,5171,13692,37.77
+2023,Backend Developer,JavaScript,6887,13692,50.3
+2023,Backend Developer,Python,6087,13692,44.46
+2023,Backend Developer,Rust,1764,13692,12.88
+2023,Data Engineer / Analyst,C,80,821,9.74
+2023,Data Engineer / Analyst,C#,133,821,16.2
+2023,Data Engineer / Analyst,C++,91,821,11.08
+2023,Data Engineer / Analyst,Go,32,821,3.9
+2023,Data Engineer / Analyst,Java,127,821,15.47
+2023,Data Engineer / Analyst,JavaScript,339,821,41.29
+2023,Data Engineer / Analyst,Python,559,821,68.09
+2023,Data Engineer / Analyst,Rust,50,821,6.09
+2023,Data Scientist / AI,C,295,1899,15.53
+2023,Data Scientist / AI,C#,205,1899,10.8
+2023,Data Scientist / AI,C++,384,1899,20.22
+2023,Data Scientist / AI,Go,184,1899,9.69
+2023,Data Scientist / AI,Java,331,1899,17.43
+2023,Data Scientist / AI,JavaScript,699,1899,36.81
+2023,Data Scientist / AI,Python,1622,1899,85.41
+2023,Data Scientist / AI,Rust,319,1899,16.8
+2023,DevOps / Cloud,C,346,2409,14.36
+2023,DevOps / Cloud,C#,485,2409,20.13
+2023,DevOps / Cloud,C++,358,2409,14.86
+2023,DevOps / Cloud,Go,905,2409,37.57
+2023,DevOps / Cloud,Java,731,2409,30.34
+2023,DevOps / Cloud,JavaScript,1254,2409,52.05
+2023,DevOps / Cloud,Python,1720,2409,71.4
+2023,DevOps / Cloud,Rust,353,2409,14.65
+2023,Frontend Developer,C,327,5028,6.5
+2023,Frontend Developer,C#,737,5028,14.66
+2023,Frontend Developer,C++,401,5028,7.98
+2023,Frontend Developer,Go,240,5028,4.77
+2023,Frontend Developer,Java,790,5028,15.71
+2023,Frontend Developer,JavaScript,4646,5028,92.4
+2023,Frontend Developer,Python,1073,5028,21.34
+2023,Frontend Developer,Rust,257,5028,5.11
+2023,Full-stack Developer,C,3048,25653,11.88
+2023,Full-stack Developer,C#,9170,25653,35.75
+2023,Full-stack Developer,C++,3692,25653,14.39
+2023,Full-stack Developer,Go,3160,25653,12.32
+2023,Full-stack Developer,Java,7703,25653,30.03
+2023,Full-stack Developer,JavaScript,21986,25653,85.71
+2023,Full-stack Developer,Python,10184,25653,39.7
+2023,Full-stack Developer,Rust,2732,25653,10.65
+2023,Mobile Developer,C,324,2581,12.55
+2023,Mobile Developer,C#,399,2581,15.46
+2023,Mobile Developer,C++,407,2581,15.77
+2023,Mobile Developer,Go,130,2581,5.04
+2023,Mobile Developer,Java,1129,2581,43.74
+2023,Mobile Developer,JavaScript,934,2581,36.19
+2023,Mobile Developer,Python,648,2581,25.11
+2023,Mobile Developer,Rust,109,2581,4.22
+2024,Backend Developer,C,1261,9620,13.11
+2024,Backend Developer,C#,2332,9620,24.24
+2024,Backend Developer,C++,1538,9620,15.99
+2024,Backend Developer,Go,2030,9620,21.1
+2024,Backend Developer,Java,3660,9620,38.05
+2024,Backend Developer,JavaScript,4839,9620,50.3
+2024,Backend Developer,Python,4486,9620,46.63
+2024,Backend Developer,Rust,1208,9620,12.56
+2024,Data Engineer / Analyst,C,157,1577,9.96
+2024,Data Engineer / Analyst,C#,254,1577,16.11
+2024,Data Engineer / Analyst,C++,178,1577,11.29
+2024,Data Engineer / Analyst,Go,123,1577,7.8
+2024,Data Engineer / Analyst,Java,348,1577,22.07
+2024,Data Engineer / Analyst,JavaScript,576,1577,36.53
+2024,Data Engineer / Analyst,Python,1246,1577,79.01
+2024,Data Engineer / Analyst,Rust,134,1577,8.5
+2024,Data Scientist / AI,C,320,1719,18.62
+2024,Data Scientist / AI,C#,227,1719,13.21
+2024,Data Scientist / AI,C++,439,1719,25.54
+2024,Data Scientist / AI,Go,200,1719,11.63
+2024,Data Scientist / AI,Java,355,1719,20.65
+2024,Data Scientist / AI,JavaScript,691,1719,40.2
+2024,Data Scientist / AI,Python,1472,1719,85.63
+2024,Data Scientist / AI,Rust,255,1719,14.83
+2024,DevOps / Cloud,C,290,1602,18.1
+2024,DevOps / Cloud,C#,323,1602,20.16
+2024,DevOps / Cloud,C++,255,1602,15.92
+2024,DevOps / Cloud,Go,591,1602,36.89
+2024,DevOps / Cloud,Java,484,1602,30.21
+2024,DevOps / Cloud,JavaScript,781,1602,48.75
+2024,DevOps / Cloud,Python,1156,1602,72.16
+2024,DevOps / Cloud,Rust,239,1602,14.92
+2024,Frontend Developer,C,206,3220,6.4
+2024,Frontend Developer,C#,403,3220,12.52
+2024,Frontend Developer,C++,270,3220,8.39
+2024,Frontend Developer,Go,178,3220,5.53
+2024,Frontend Developer,Java,456,3220,14.16
+2024,Frontend Developer,JavaScript,2963,3220,92.02
+2024,Frontend Developer,Python,745,3220,23.14
+2024,Frontend Developer,Rust,144,3220,4.47
+2024,Full-stack Developer,C,2288,17737,12.9
+2024,Full-stack Developer,C#,6360,17737,35.86
+2024,Full-stack Developer,C++,2653,17737,14.96
+2024,Full-stack Developer,Go,2276,17737,12.83
+2024,Full-stack Developer,Java,5402,17737,30.46
+2024,Full-stack Developer,JavaScript,15089,17737,85.07
+2024,Full-stack Developer,Python,7379,17737,41.6
+2024,Full-stack Developer,Rust,1882,17737,10.61
+2024,Mobile Developer,C,277,1946,14.23
+2024,Mobile Developer,C#,315,1946,16.19
+2024,Mobile Developer,C++,348,1946,17.88
+2024,Mobile Developer,Go,107,1946,5.5
+2024,Mobile Developer,Java,843,1946,43.32
+2024,Mobile Developer,JavaScript,717,1946,36.84
+2024,Mobile Developer,Python,512,1946,26.31
+2024,Mobile Developer,Rust,88,1946,4.52
+2025,Backend Developer,C,661,4695,14.08
+2025,Backend Developer,C#,1153,4695,24.56
+2025,Backend Developer,C++,760,4695,16.19
+2025,Backend Developer,Go,1143,4695,24.35
+2025,Backend Developer,Java,1717,4695,36.57
+2025,Backend Developer,JavaScript,2659,4695,56.63
+2025,Backend Developer,Python,2553,4695,54.38
+2025,Backend Developer,Rust,742,4695,15.8
+2025,Data Engineer / Analyst,C,148,1042,14.2
+2025,Data Engineer / Analyst,C#,190,1042,18.23
+2025,Data Engineer / Analyst,C++,157,1042,15.07
+2025,Data Engineer / Analyst,Go,107,1042,10.27
+2025,Data Engineer / Analyst,Java,232,1042,22.26
+2025,Data Engineer / Analyst,JavaScript,461,1042,44.24
+2025,Data Engineer / Analyst,Python,871,1042,83.59
+2025,Data Engineer / Analyst,Rust,98,1042,9.4
+2025,Data Scientist / AI,C,168,1025,16.39
+2025,Data Scientist / AI,C#,143,1025,13.95
+2025,Data Scientist / AI,C++,251,1025,24.49
+2025,Data Scientist / AI,Go,136,1025,13.27
+2025,Data Scientist / AI,Java,218,1025,21.27
+2025,Data Scientist / AI,JavaScript,460,1025,44.88
+2025,Data Scientist / AI,Python,925,1025,90.24
+2025,Data Scientist / AI,Rust,146,1025,14.24
+2025,DevOps / Cloud,C,191,1106,17.27
+2025,DevOps / Cloud,C#,230,1106,20.8
+2025,DevOps / Cloud,C++,183,1106,16.55
+2025,DevOps / Cloud,Go,487,1106,44.03
+2025,DevOps / Cloud,Java,328,1106,29.66
+2025,DevOps / Cloud,JavaScript,587,1106,53.07
+2025,DevOps / Cloud,Python,845,1106,76.4
+2025,DevOps / Cloud,Rust,196,1106,17.72
+2025,Frontend Developer,C,94,1402,6.7
+2025,Frontend Developer,C#,170,1402,12.13
+2025,Frontend Developer,C++,108,1402,7.7
+2025,Frontend Developer,Go,98,1402,6.99
+2025,Frontend Developer,Java,207,1402,14.76
+2025,Frontend Developer,JavaScript,1298,1402,92.58
+2025,Frontend Developer,Python,393,1402,28.03
+2025,Frontend Developer,Rust,82,1402,5.85
+2025,Full-stack Developer,C,1243,9111,13.64
+2025,Full-stack Developer,C#,3259,9111,35.77
+2025,Full-stack Developer,C++,1390,9111,15.26
+2025,Full-stack Developer,Go,1382,9111,15.17
+2025,Full-stack Developer,Java,2706,9111,29.7
+2025,Full-stack Developer,JavaScript,7939,9111,87.14
+2025,Full-stack Developer,Python,4416,9111,48.47
+2025,Full-stack Developer,Rust,1126,9111,12.36
+2025,Mobile Developer,C,143,931,15.36
+2025,Mobile Developer,C#,137,931,14.72
+2025,Mobile Developer,C++,157,931,16.86
+2025,Mobile Developer,Go,79,931,8.49
+2025,Mobile Developer,Java,382,931,41.03
+2025,Mobile Developer,JavaScript,417,931,44.79
+2025,Mobile Developer,Python,321,931,34.48
+2025,Mobile Developer,Rust,63,931,6.77
+2026,Backend Developer,C,263,1820,14.45
+2026,Backend Developer,C#,422,1820,23.19
+2026,Backend Developer,C++,313,1820,17.2
+2026,Backend Developer,Go,407,1820,22.36
+2026,Backend Developer,Java,648,1820,35.6
+2026,Backend Developer,JavaScript,946,1820,51.98
+2026,Backend Developer,Python,992,1820,54.51
+2026,Backend Developer,Rust,344,1820,18.9
+2026,Data Engineer / Analyst,C,54,413,13.08
+2026,Data Engineer / Analyst,C#,73,413,17.68
+2026,Data Engineer / Analyst,C++,64,413,15.5
+2026,Data Engineer / Analyst,Go,44,413,10.65
+2026,Data Engineer / Analyst,Java,100,413,24.21
+2026,Data Engineer / Analyst,JavaScript,192,413,46.49
+2026,Data Engineer / Analyst,Python,336,413,81.36
+2026,Data Engineer / Analyst,Rust,48,413,11.62
+2026,Data Scientist / AI,C,97,457,21.23
+2026,Data Scientist / AI,C#,67,457,14.66
+2026,Data Scientist / AI,C++,118,457,25.82
+2026,Data Scientist / AI,Go,81,457,17.72
+2026,Data Scientist / AI,Java,94,457,20.57
+2026,Data Scientist / AI,JavaScript,214,457,46.83
+2026,Data Scientist / AI,Python,408,457,89.28
+2026,Data Scientist / AI,Rust,86,457,18.82
+2026,DevOps / Cloud,C,66,391,16.88
+2026,DevOps / Cloud,C#,65,391,16.62
+2026,DevOps / Cloud,C++,64,391,16.37
+2026,DevOps / Cloud,Go,165,391,42.2
+2026,DevOps / Cloud,Java,129,391,32.99
+2026,DevOps / Cloud,JavaScript,214,391,54.73
+2026,DevOps / Cloud,Python,310,391,79.28
+2026,DevOps / Cloud,Rust,71,391,18.16
+2026,Frontend Developer,C,28,440,6.36
+2026,Frontend Developer,C#,53,440,12.05
+2026,Frontend Developer,C++,37,440,8.41
+2026,Frontend Developer,Go,43,440,9.77
+2026,Frontend Developer,Java,72,440,16.36
+2026,Frontend Developer,JavaScript,395,440,89.77
+2026,Frontend Developer,Python,129,440,29.32
+2026,Frontend Developer,Rust,35,440,7.95
+2026,Full-stack Developer,C,526,4050,12.99
+2026,Full-stack Developer,C#,1425,4050,35.19
+2026,Full-stack Developer,C++,613,4050,15.14
+2026,Full-stack Developer,Go,615,4050,15.19
+2026,Full-stack Developer,Java,1114,4050,27.51
+2026,Full-stack Developer,JavaScript,3320,4050,81.98
+2026,Full-stack Developer,Python,1990,4050,49.14
+2026,Full-stack Developer,Rust,622,4050,15.36
+2026,Mobile Developer,C,49,338,14.5
+2026,Mobile Developer,C#,43,338,12.72
+2026,Mobile Developer,C++,55,338,16.27
+2026,Mobile Developer,Go,27,338,7.99
+2026,Mobile Developer,Java,110,338,32.54
+2026,Mobile Developer,JavaScript,122,338,36.09
+2026,Mobile Developer,Python,112,338,33.14
+2026,Mobile Developer,Rust,30,338,8.88
